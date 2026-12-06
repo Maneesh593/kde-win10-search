@@ -13,6 +13,7 @@
     <entry name="focusBorderColor" type="String"><default>#0078d7</default></entry>
     <entry name="borderWidth" type="Int"><default>1</default></entry>
     <entry name="fontSize" type="Int"><default>0</default></entry>
+    <entry name="iconOnly" type="Bool"><default>false</default></entry>
     <entry name="showIcon" type="Bool"><default>true</default></entry>
     <entry name="placeholderText" type="String"><default>Type here to search</default></entry>
     <entry name="popupWidth" type="Int"><default>480</default></entry>

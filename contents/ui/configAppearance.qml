@@ -21,6 +21,7 @@ KCM.SimpleKCM {
     property alias cfg_backgroundOpacity: backgroundOpacity.value
     property alias cfg_popupOpacity: popupOpacity.value
     property alias cfg_useThemeColors: useThemeColors.checked
+    property alias cfg_iconOnly: iconOnly.checked
     property alias cfg_showIcon: showIcon.checked
     property alias cfg_popupUseTheme: popupUseTheme.checked
     property alias cfg_reverseResults: reverseResults.checked
@@ -99,7 +100,12 @@ KCM.SimpleKCM {
             Kirigami.FormData.label: i18n("Placeholder text:")
         }
         QQC2.CheckBox {
+            id: iconOnly
+            text: i18n("Icon only (expands when clicked)")
+        }
+        QQC2.CheckBox {
             id: showIcon
+            enabled: !iconOnly.checked
             Kirigami.FormData.label: ""
             text: i18n("Show magnifier icon")
         }

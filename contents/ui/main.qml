@@ -8,7 +8,6 @@ import org.kde.plasma.plasmoid
 PlasmoidItem {
     id: root
 
-
     preferredRepresentation: fullRepresentation
     Plasmoid.constraintHints: Plasmoid.CanFillArea
 
@@ -20,6 +19,7 @@ PlasmoidItem {
         readonly property bool windowActive: Window.active
 
         property bool session: false
+        readonly property bool collapsed: cfg.iconOnly && !session
 
         readonly property color fillColor: cfg.useThemeColors ? Kirigami.Theme.backgroundColor : cfg.backgroundColor
         readonly property color inkColor: cfg.useThemeColors ? Kirigami.Theme.textColor : cfg.textColor
@@ -31,13 +31,12 @@ PlasmoidItem {
         Kirigami.Theme.colorSet: Kirigami.Theme.View
         Kirigami.Theme.inherit: false
 
-        Layout.minimumWidth: vertical ? 0 : cfg.barWidth + 2 * cfg.sideMargin
+        Layout.minimumWidth: vertical ? 0 : (collapsed ? cfg.barHeight : cfg.barWidth) + 2 * cfg.sideMargin
         Layout.preferredWidth: Layout.minimumWidth
         Layout.maximumWidth: vertical ? Number.POSITIVE_INFINITY : Layout.minimumWidth
         Layout.minimumHeight: vertical ? cfg.barHeight : 0
         Layout.preferredHeight: cfg.barHeight
         Layout.fillHeight: !vertical
-
 
         function placeAnchor() {
             const panelOrigin = bar.mapFromItem(null, 0, 0);
@@ -47,6 +46,14 @@ PlasmoidItem {
             popupAnchor.height = vertical ? box.height : bar.Window.height;
         }
         onSessionChanged: if (session) placeAnchor()
+        Connections {
+            target: box
+            function onWidthChanged() {
+                if (bar.session) {
+                    bar.placeAnchor();
+                }
+            }
+        }
 
         function begin() {
             const containment = Plasmoid.containment;
@@ -61,7 +68,6 @@ PlasmoidItem {
             Qt.callLater(() => input.forceActiveFocus());
         }
 
-
         function finish(restorePrevious) {
             if (!session) {
                 return;
@@ -73,7 +79,6 @@ PlasmoidItem {
                                                           : PlasmaCore.Types.ActiveStatus;
             Plasmoid.status = PlasmaCore.Types.PassiveStatus;
         }
-
 
         onWindowActiveChanged: if (!windowActive) finish(false)
 
@@ -100,7 +105,7 @@ PlasmoidItem {
             border.color: input.activeFocus ? bar.activeBorder : bar.idleBorder
 
             HoverHandler {
-                cursorShape: Qt.IBeamCursor
+                cursorShape: bar.collapsed ? Qt.PointingHandCursor : Qt.IBeamCursor
             }
             PointHandler {
                 acceptedButtons: Qt.LeftButton
@@ -109,9 +114,8 @@ PlasmoidItem {
 
             Kirigami.Icon {
                 id: icon
-                visible: bar.cfg.showIcon
-                anchors.left: parent.left
-                anchors.leftMargin: Kirigami.Units.largeSpacing
+                visible: bar.cfg.showIcon || bar.cfg.iconOnly
+                x: bar.collapsed ? Math.round((box.width - width) / 2) : Kirigami.Units.largeSpacing
                 anchors.verticalCenter: parent.verticalCenter
                 width: visible ? Math.min(Kirigami.Units.iconSizes.smallMedium, box.height * 0.6) : 0
                 height: width
@@ -123,6 +127,7 @@ PlasmoidItem {
 
             TextInput {
                 id: input
+                visible: !bar.collapsed
                 anchors.left: icon.right
                 anchors.right: parent.right
                 anchors.top: parent.top
@@ -150,12 +155,10 @@ PlasmoidItem {
                     }
                 }
 
-
                 PointHandler {
                     acceptedButtons: Qt.LeftButton
                     onActiveChanged: if (active) bar.begin()
                 }
-
 
                 Timer {
                     id: leaveCheck
@@ -228,7 +231,6 @@ PlasmoidItem {
         Item {
             id: popupAnchor
         }
-
 
         PlasmaCore.Dialog {
             id: popup
