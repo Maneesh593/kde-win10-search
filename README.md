@@ -1,6 +1,6 @@
 # kde-win10-search
 <div align="center">
-  <img src="https://iili.io/ooppQix.gif" width="75%">
+  <img src="https://iili.io/ooppQix.gif" width="75%" alt="demo gif">
 </div>
 A Windows 10 style search for KDE Plasma, where the search bar is inside the taskbar. Not that great of an implementation, but it's certainly better then the only other search bar widget I found.
 
@@ -10,14 +10,14 @@ By default, the search bar is themed to look like the Windows 10 light-theme sea
 
 ## screenshots
 <div align="center">
-  <img src="https://iili.io/ooydCEG.png" width="50%">
+  <img src="https://iili.io/ooydCEG.png" width="50%" alt="default appearance">
 </div>
 <div align="center">
-  <img src="https://iili.io/ooy2BwP.png" width="50%">
+  <img src="https://iili.io/ooy2BwP.png" width="50%" alt="dark preset">
 </div>
 <div align="center">
-  <img src="https://iili.io/ooy2GKG.png" width="50%">
+  <img src="https://iili.io/ooy2GKG.png" width="50%" alt="ex 1">
 </div>
 <div align="center">
-  <img src="https://iili.io/ooy2bUv.png" width="50%">
+  <img src="https://iili.io/ooy2bUv.png" width="50%" alt="ex 2">
 </div>
