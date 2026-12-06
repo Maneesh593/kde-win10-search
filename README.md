@@ -14,7 +14,7 @@ By default, the search bar is themed to look like the Windows 10 light-theme sea
 ![example 1](https://iili.io/ooy2GKG.png)
 ![example 2](https://iili.io/ooy2bUv.png)
 <div align="center">
-  <img src="https://iili.io/ooydCEG.png" width="50%">
+  <img src="https://iili.io/ooydCEG.png" width="20%">
 </div>
 <div align="center">
   <img src="https://iili.io/ooy2BwP.png" width="50%">
