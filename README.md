@@ -10,14 +10,14 @@ By default, the search bar is themed to look like the Windows 10 light-theme sea
 
 ## screenshots
 <div align="center">
-  <img src="https://iili.io/ooydCEG.png" width="20%">
+  <img src="https://iili.io/ooydCEG.png" width="50%">
 </div>
 <div align="center">
-  <img src="https://iili.io/ooy2BwP.png" width="20%">
+  <img src="https://iili.io/ooy2BwP.png" width="50%">
 </div>
 <div align="center">
-  <img src="https://iili.io/ooy2GKG.png" width="20%">
+  <img src="https://iili.io/ooy2GKG.png" width="50%">
 </div>
 <div align="center">
-  <img src="https://iili.io/ooy2bUv.png" width="20%">
+  <img src="https://iili.io/ooy2bUv.png" width="50%">
 </div>
