@@ -2,7 +2,7 @@
 <div align="center">
   <img src="https://iili.io/ooppQix.gif" width="75%" alt="demo gif">
 </div>
-A Windows 10 style search for KDE Plasma, where the search bar is inside the taskbar. Not that great of an implementation, but it's certainly better then the only other search bar widget I found.
+A Windows 10 style search for KDE Plasma, where the search bar is inside the taskbar. Not that great of an implementation, but it's certainly better then the only other search bar widget I found. Supports all your KRunner extensions, as this is powered by KRunner.
 
 To install, download the .plasmoid file from releases, right click ur panel taskbar thing, press Show Panel Configuration, then Add or Manage Widgets in the top left, then Get New in the top right of the sidebar that just appeared, and finally click Install Widget from Local File and choose the file. Finally, go back into Add or Manage Widgets and drag your widget into the taskbar.
 
