@@ -9,19 +9,15 @@ To install, download the .plasmoid file from releases, right click ur panel task
 By default, the search bar is themed to look like the Windows 10 light-theme search bar, but you can change it to Windows 10 dark search bar, your Plasma theme, or you can manually customize it. To customize it, right click the panel and click Show Panel Configuration, then hover your mouse over the search bar and press Configure.
 
 ## screenshots
-![default appearance](https://iili.io/ooydCEG.png)
-![dark preset](https://iili.io/ooy2BwP.png)
-![example 1](https://iili.io/ooy2GKG.png)
-![example 2](https://iili.io/ooy2bUv.png)
 <div align="center">
   <img src="https://iili.io/ooydCEG.png" width="20%">
 </div>
 <div align="center">
-  <img src="https://iili.io/ooy2BwP.png" width="50%">
+  <img src="https://iili.io/ooy2BwP.png" width="20%">
 </div>
 <div align="center">
-  <img src="https://iili.io/ooy2GKG.png" width="50%">
+  <img src="https://iili.io/ooy2GKG.png" width="20%">
 </div>
 <div align="center">
-  <img src="https://iili.io/ooy2bUv.png" width="50%">
+  <img src="https://iili.io/ooy2bUv.png" width="20%">
 </div>
